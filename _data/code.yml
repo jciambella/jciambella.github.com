@@ -6,4 +6,4 @@
 
 - name: "JRef"
   url: "https://github.com/jciambella/JRef"
-  text: "A local, file-first reference manager for people who write papers in LaTeX, with per-project BibTeX files and a desktop and Android app."
+  text: "A free, local, file-first reference manager for people who write papers in LaTeX, with per-project BibTeX files kept in sync with your manuscripts; for Windows, macOS and Linux."

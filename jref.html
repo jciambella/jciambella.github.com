@@ -2,9 +2,10 @@
 layout: default
 title: JRef
 description: >-
-  JRef, a local, file-first reference manager for people who write papers in LaTeX:
-  drag-and-drop import, deterministic citation keys, per-project BibTeX files, full-text
-  search, multi-device sync and an optional AI assistant.
+  JRef, a free, local, file-first reference manager for people who write papers in LaTeX:
+  drag-and-drop import or import by DOI and arXiv ID, deterministic citation keys, per-project
+  BibTeX files, full-text search, multi-device sync and an optional AI assistant. For Windows,
+  macOS and Linux.
 permalink: /jref/
 ---
 <header class="page-head jref-head">
@@ -14,9 +15,11 @@ permalink: /jref/
     <p class="lede">
       A local, file-first reference manager for people who write papers in LaTeX. Every PDF is
       stored once, named after its citation key, and every project keeps its own BibTeX file up
-      to date, if you like directly inside the folder of the manuscript you are writing.
+      to date, if you like directly inside the folder of the manuscript you are writing. Free
+      software for Windows, macOS and Linux.
     </p>
     <ul class="links">
+      <li><a href="https://github.com/jciambella/JRef/releases/latest">{% include icon.html name="arrow" %}Download</a></li>
       <li><a href="https://github.com/jciambella/JRef" rel="me">{% include icon.html name="link" %}Source on GitHub</a></li>
     </ul>
   </div>
@@ -35,10 +38,11 @@ permalink: /jref/
   <div class="block-head"><h2 id="h-features">Main capabilities</h2></div>
   <ul class="themes">
     <li class="theme"><div class="card">
-      <h3>Import by drag and drop</h3>
+      <h3>Import by drag and drop or by DOI</h3>
       <p>PDFs are hashed (SHA-256) so duplicates are refused. JRef reads the DOI or arXiv ID from
       the first pages, fetches the record from Crossref or arXiv, and falls back to an OpenAlex
-      title search when the PDF prints no identifier.</p>
+      title search when the PDF prints no identifier. References without a PDF can be added from
+      their DOI or arXiv ID, several at a time (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd>).</p>
     </div></li>
     <li class="theme"><div class="card">
       <h3>Deterministic keys and file names</h3>
@@ -65,8 +69,9 @@ permalink: /jref/
     </div></li>
     <li class="theme"><div class="card">
       <h3>Several devices, one library</h3>
-      <p>PCs and an Android app share one library through any synchronised folder (Dropbox, Google
-      Drive, OneDrive, Qsync, Syncthing) using per-device change journals instead of a shared database.</p>
+      <p>Several computers share one library through any synchronised folder (Dropbox, Google
+      Drive, OneDrive, Qsync, Syncthing) using per-device change journals instead of a shared
+      database. An Android app built on the same core is in preparation.</p>
     </div></li>
     <li class="theme"><div class="card">
       <h3>Share a project</h3>
@@ -75,24 +80,67 @@ permalink: /jref/
     </div></li>
     <li class="theme"><div class="card">
       <h3>Study mode and Ask AI</h3>
-      <p>Notes and questions about a paper, using your own API key (OpenAI, Anthropic, Google) or a
-      local model through Ollama.</p>
+      <p>Notes and questions about a paper, using your own API key (Anthropic, OpenAI, Google or
+      any OpenAI-compatible server) or a local model through Ollama. Without an API key,
+      <em>Ask in browser</em> prepares the question for the chat service you already use.</p>
     </div></li>
     <li class="theme"><div class="card">
       <h3>Inbox, supplements, Mendeley</h3>
       <p>An inbox folder imports whatever you save into it, entries can carry supplementary files
       and notes, and a Mendeley import leaves your PDFs where they are.</p>
     </div></li>
+    <li class="theme"><div class="card">
+      <h3>Local and private</h3>
+      <p>No account, no telemetry, no update check: the library is a folder of ordinary files on
+      your disk. JRef goes online only to look up a paper's details, which can be switched off,
+      and for Ask AI when you use it.</p>
+    </div></li>
+    <li class="theme"><div class="card">
+      <h3>At home on every desktop</h3>
+      <p><em>Open With</em> lists the PDF viewers your system knows without changing the default
+      one; starting JRef again brings the open window forward; the window adapts to narrow and
+      portrait screens.</p>
+    </div></li>
+    <li class="theme"><div class="card">
+      <h3>Free software</h3>
+      <p>Released under the GNU Affero General Public License, version 3 or later. Source code,
+      issue tracker and changelog are on GitHub.</p>
+    </div></li>
   </ul>
 </section>
 
 <section class="block" aria-labelledby="h-start">
-  <div class="block-head"><h2 id="h-start">Getting started</h2></div>
+  <div class="block-head"><h2 id="h-start">Download and install</h2></div>
   <div class="prose">
     <p>
-      On Windows, run the installer: it installs for the current user, needs no administrator
-      rights and brings its own Python. On Windows, macOS and Linux you can also run it from source
-      (Python 3.11 or later):
+      Get the package for your system from the
+      <a href="https://github.com/jciambella/JRef/releases/latest">latest release</a>. Each one
+      brings its own Python, so nothing else is needed.
+    </p>
+  </div>
+  <ul class="themes jref-downloads">
+    <li class="theme"><div class="card">
+      <h3>Windows 10 and 11</h3>
+      <p>Run <code>JRef-&lt;version&gt;-Setup.exe</code>: it installs for your account and needs no
+      administrator rights. Until the installer is signed, SmartScreen may say <em>“Windows
+      protected your PC”</em>: click <em>More info ▸ Run anyway</em>.</p>
+    </div></li>
+    <li class="theme"><div class="card">
+      <h3>macOS 12 or later</h3>
+      <p>Open <code>JRef-&lt;version&gt;-macOS-arm64.dmg</code> (Apple silicon) or
+      <code>-x86_64.dmg</code> (Intel) and drag JRef to Applications. The app is not notarised by
+      Apple: at the first start, <em>System Settings ▸ Privacy &amp; Security ▸ Open Anyway</em>.</p>
+    </div></li>
+    <li class="theme"><div class="card">
+      <h3>Ubuntu 22.04 or later</h3>
+      <p>Install <code>jref_&lt;version&gt;_amd64.deb</code> with
+      <code>sudo apt install ./jref_&lt;version&gt;_amd64.deb</code>, then start JRef from the
+      applications menu or with <code>jref</code>.</p>
+    </div></li>
+  </ul>
+  <div class="prose">
+    <p>
+      To run it from source instead (Windows, macOS or Linux, Python 3.11 or later):
     </p>
     <pre class="cmd"><code>git clone https://github.com/jciambella/JRef jref
 cd jref
@@ -101,8 +149,14 @@ source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -e ".[gui]"
 jref</code></pre>
     <p class="muted small">
-      The desktop app is built with PySide6 and the Android app with Kivy. Setup, sync and AI
-      documentation are in the <a href="https://github.com/jciambella/JRef">repository</a>.
+      The desktop app is built with PySide6. Read the
+      <a href="https://github.com/jciambella/JRef/blob/main/docs/setup.md">setup guide</a> before
+      putting the library in a cloud-synchronised folder; the
+      <a href="https://github.com/jciambella/JRef/blob/main/docs/privacy.md">privacy policy</a>
+      lists everything JRef sends over the network, and the
+      <a href="https://github.com/jciambella/JRef/blob/main/CHANGELOG.md">changelog</a> what
+      changed in each version. Sharing between devices and the AI assistant are documented in the
+      <a href="https://github.com/jciambella/JRef">repository</a>.
     </p>
   </div>
 </section>
