@@ -28,6 +28,17 @@
 # ---------------------------------------------------------------- 2026
 - type: journal
   year: 2026
+  title: "Stable stretch reversal in the biaxial tension of isotropic hyperelastic membranes"
+  authors: ["Ciambella, J."]
+  venue: "Proceedings of the Royal Society A"
+  volume: 482
+  pages: "20260707"
+  doi: "10.1098/rspa.2026.0707"
+  code: "https://github.com/jciambella/stretch_reversal_paper"
+  topics: [elasticity]
+
+- type: journal
+  year: 2026
   title: "Enhancing nonlinear viscoelastic modeling of elastomers through neural networks: a deep rheological element"
   authors: ["Califano, F.", "Ciambella, J."]
   venue: "Mechanics of Materials"
@@ -454,7 +465,7 @@
   issue: 18
   pages: "184902"
   doi: "10.1063/1.4921101"
-  topics: [fibres]
+  topics: [elasticity, fibres]
 
 - type: conference
   year: 2015
@@ -485,7 +496,7 @@
   issue: 2163
   pages: "20130691"
   doi: "10.1098/rspa.2013.0691"
-  topics: [fibres]
+  topics: [elasticity, fibres]
   selected: true
 
 - type: journal

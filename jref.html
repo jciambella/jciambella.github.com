@@ -4,8 +4,8 @@ title: JRef
 description: >-
   JRef, a free, local, file-first reference manager for people who write papers in LaTeX:
   drag-and-drop import or import by DOI and arXiv ID, deterministic citation keys, per-project
-  BibTeX files, full-text search, multi-device sync and an optional AI assistant. For Windows,
-  macOS and Linux.
+  BibTeX files, full-text search, ratings, multi-device sync, notes with typeset LaTeX and
+  optional AI questions about a paper or a whole project. For Windows, macOS and Linux.
 permalink: /jref/
 ---
 <header class="page-head jref-head">
@@ -62,10 +62,10 @@ permalink: /jref/
       (one click adds those the library has), and never cited.</p>
     </div></li>
     <li class="theme"><div class="card">
-      <h3>Full-text search</h3>
+      <h3>Search, filter and rate</h3>
       <p>Over metadata and the text of the PDFs (SQLite FTS5), with field syntax such as
-      <code>author:anand journal:solids year:2015-2020 is:unread</code>. <kbd>Ctrl</kbd>+<kbd>K</kbd>
-      also runs commands.</p>
+      <code>author:anand year:2015-2020 rating:&gt;=4</code>. Rate papers from one to five stars,
+      filter and sort by rating; <kbd>Ctrl</kbd>+<kbd>K</kbd> also runs commands.</p>
     </div></li>
     <li class="theme"><div class="card">
       <h3>Several devices, one library</h3>
@@ -79,10 +79,12 @@ permalink: /jref/
       <code>.bib</code>, ready to send to colleagues. The library itself is not touched.</p>
     </div></li>
     <li class="theme"><div class="card">
-      <h3>Study mode and Ask AI</h3>
-      <p>Notes and questions about a paper, using your own API key (Anthropic, OpenAI, Google or
-      any OpenAI-compatible server) or a local model through Ollama. Without an API key,
-      <em>Ask in browser</em> prepares the question for the chat service you already use.</p>
+      <h3>Notes and Ask AI</h3>
+      <p>Notes in Markdown with typeset LaTeX, for a paper or a project. Ask AI about one paper, or
+      about a whole project: its catalogue goes with passages of the PDFs found for each question,
+      answers cite <code>\cite{Key}</code>, and <em>Ask Each Paper</em> tabulates one question across
+      the papers. With your own API key (Anthropic, OpenAI, Google or any OpenAI-compatible server),
+      a local model through Ollama, or <em>Ask in browser</em> with a subscription.</p>
     </div></li>
     <li class="theme"><div class="card">
       <h3>Inbox, supplements, Mendeley</h3>

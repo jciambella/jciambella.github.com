@@ -652,10 +652,12 @@ a.tile-theme:hover .tile-img img { transform: scale(1.05); }
 .tile-theme.t1 .tile-img img { object-fit: contain; padding: 1.5rem; }
 .tile-theme.t1 h3 { font-size: 1.5rem; letter-spacing: -0.03em; }
 .tile-theme.t1 p { font-size: 0.95rem; }
-.tile-theme.t6 { grid-column: span 12; flex-direction: row; }
-.tile-theme.t6 .tile-img { width: 50%; aspect-ratio: 16 / 7; border-bottom: 0; border-right: 1px solid var(--line); }
-.tile-theme.t6 .tile-body { display: flex; flex-direction: column; justify-content: center; padding: 2rem 2.25rem; }
-.tile-theme.t6 h3 { font-size: 1.5rem; letter-spacing: -0.03em; }
+/* Seven themes: t1 large, t2–t5 in a 2×2 block beside it, t6 and t7 side by side below. */
+.tile-theme.t6, .tile-theme.t7 { grid-column: span 6; }
+@media (min-width: 981px) {
+  .tile-theme.t6 .tile-body, .tile-theme.t7 .tile-body { padding: 1.25rem 1.5rem 1.4rem; }
+  .tile-theme.t6 h3, .tile-theme.t7 h3 { font-size: 1.3rem; letter-spacing: -0.02em; }
+}
 :where([data-theme="dark"]) .tile-theme .tile-img img { filter: brightness(.92); }
 
 /* feed */
@@ -709,8 +711,7 @@ a.tile-theme:hover .tile-img img { transform: scale(1.05); }
   .affil-logo img { height: 52px; }
   .tile-intro .role { font-size: 0.95rem; }
   .tile-intro .bio { margin-top: 1.3rem; padding-top: 1.2rem; font-size: 0.98rem; }
-  .tile-theme, .tile-theme.t6 { grid-column: span 12; flex-direction: column; }
-  .tile-theme.t6 .tile-img { width: 100%; aspect-ratio: 16 / 10; border-right: 0; border-bottom: 1px solid var(--line); }
+  .tile-theme, .tile-theme.t6, .tile-theme.t7 { grid-column: span 12; flex-direction: column; }
   .site-header { top: 8px; margin-top: 8px; }
   .header-inner { border-radius: 20px; padding: 0.55rem 0.6rem 0.5rem 0.9rem; gap: 0.3rem; }
   .site-header nav { width: 100%; }

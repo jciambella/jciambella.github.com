@@ -68,6 +68,21 @@
     to pseudo-ductile failure, and fatigue-driven ablation of viscoelastic
     elastomers.
 
+- key: elasticity
+  image: /assets/img/research/elasticity.webp
+  thumb: /assets/img/research/elasticity-thumb.webp
+  image_alt: "A square membrane pulled by dead loads P and αP, and a plot of the transverse stretch λ2 against P: one curve dips to a minimum, the other rises to a maximum and then falls to a limit point."
+  caption: "Transverse stretch λ₂ of a membrane under unequal biaxial dead loads P and αP. For a strain energy W(I₁) at α = 0.2 it falls to a minimum and grows again (benign reversal); for W(I₂) at α = 0.8 it rises to a maximum and then decreases while its own load keeps growing (counter-intuitive reversal), before a limit point. Both reversals occur on a stable branch, det **H** > 0."
+  credit: "From Ciambella, *Proc. R. Soc. A* 482 (2026)."
+  title: "Nonlinear elasticity"
+  short: "Stability of hyperelastic membranes, universal relations and continuum models of auxetic solids."
+  body: >-
+    Finite elasticity of soft solids: stretch reversal and stability of
+    isotropic hyperelastic membranes under biaxial dead loads, and its link
+    with the Treloar–Kearsley instability; universal relations for strain
+    energies that depend on a single invariant; and continuum hyperelastic
+    models of auxetic materials and open-cell foams.
+
 - key: fibres
   image: /assets/img/research/fibres.webp
   thumb: /assets/img/research/fibres-thumb.webp

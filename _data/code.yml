@@ -2,7 +2,7 @@
 
 - name: "stretch_reversal_paper"
   url: "https://github.com/jciambella/stretch_reversal_paper"
-  text: "Code reproducing the figures and Table 1 of “Stable stretch reversal in the biaxial tension of isotropic hyperelastic membranes” (manuscript submitted to Proc. R. Soc. A)."
+  text: "Code reproducing the figures and Table 1 of “Stable stretch reversal in the biaxial tension of isotropic hyperelastic membranes”, Proc. R. Soc. A 482, 20260707 (2026)."
 
 - name: "JRef"
   url: "https://github.com/jciambella/JRef"
