@@ -86,7 +86,10 @@ e-mail clients show when a link to the site is shared; it is set under
 
 The site uses the "Bento" theme: rounded tiles on a quiet background, a
 floating pill menu, Geist for text and Geist Mono for small labels, with light
-and dark versions that follow the visitor's system setting. The fonts are
+and dark versions. The site follows the visitor's system setting until they
+press the sun/moon switch at the end of the menu; their choice is then
+remembered in the browser. Dark-mode rules in the stylesheet start with
+`[data-theme="dark"]`. The fonts are
 self-hosted in `assets/fonts/` (SIL Open Font License), so no request goes to
 Google Fonts. All styles are in `assets/css/main.css`: the shared layout rules
 come first and the theme layer is at the end of the file; colours are the
